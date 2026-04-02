@@ -1,0 +1,1 @@
+[All of my projects are inspired by a Scrimba course. Rather than using the provided solution, I reworked it independently to improve cross-platform compatibility and refine the design with my own touches.]
